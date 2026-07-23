@@ -7,7 +7,7 @@
   },
   "server": {
     "ip": "acesmcs.aternos.me",
-    "port": 21072,
+    "port": 11825,
     "version": "1.20.1",
     "try-creative": false
   },
